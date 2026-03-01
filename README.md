@@ -2,6 +2,62 @@
 
 Simple Spring Boot REST API for managing books with full CRUD and advanced query support.
 
+Postman Screenshots
+
+POST:
+
+
+<img width="449" height="602" alt="Screenshot 2026-02-28 at 9 48 27 pm" src="https://github.com/user-attachments/assets/93d36dc8-3377-4ac8-9fb2-548988803bdb" />
+
+
+
+GET: Get All
+
+
+<img width="442" height="662" alt="Screenshot 2026-02-28 at 9 53 14 pm" src="https://github.com/user-attachments/assets/9922be93-3a54-43d0-8a94-9562b2346af7" />
+
+
+
+GET: Get ID
+
+
+<img width="466" height="640" alt="Screenshot 2026-02-28 at 9 53 35 pm" src="https://github.com/user-attachments/assets/754b084d-766e-41e7-b35b-196c9a416105" />
+
+
+
+PUT: 
+
+
+<img width="449" height="609" alt="Screenshot 2026-02-28 at 9 54 12 pm" src="https://github.com/user-attachments/assets/c7f5ad51-c6f3-47ed-b9dc-924719b52862" />
+
+
+
+PATCH:
+
+
+<img width="447" height="617" alt="Screenshot 2026-02-28 at 9 54 28 pm" src="https://github.com/user-attachments/assets/8d4cc7cc-99c4-4d4e-982b-463509e3fd5b" />
+
+
+
+GET: Pagination
+
+
+<img width="449" height="692" alt="Screenshot 2026-02-28 at 9 54 50 pm" src="https://github.com/user-attachments/assets/9af35fad-a421-4a13-9097-e2e1d2ff3612" />
+
+
+
+GET: Advanced Search
+
+
+<img width="452" height="617" alt="Screenshot 2026-02-28 at 9 55 05 pm" src="https://github.com/user-attachments/assets/96b464b2-8700-438d-968f-6e08284b9947" />
+
+
+
+DEL:
+
+
+<img width="450" height="514" alt="Screenshot 2026-02-28 at 9 55 47 pm" src="https://github.com/user-attachments/assets/cf606b87-38ff-4938-8499-9d4b3e69efd8" />
+
 ## Tech Stack
 - Java 17
 - Spring Boot 3
